@@ -339,6 +339,16 @@ nav a.l.on{color:var(--ink)}nav a.l.on::after{content:"";display:block;height:1.
 .v-per{display:none}#packs.per .v-std{display:none}#packs.per .v-per{display:inline}
 #heroV .hv{display:none}
 @media(max-width:620px){.vsw{display:flex}.vsw button{flex:1;padding:10px 8px}}
+
+.sws{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.sws .vsw{margin-top:0}
+.pack .pv{position:relative}.pack .pimg{width:100%;height:100%;object-fit:cover;object-position:50% 58%;display:block;transform:scale(1.18);transition:opacity .25s}
+.pack .cnt{position:absolute;top:12px;right:12px;background:var(--red);color:#fff;font:700 15px Inter,sans-serif;padding:6px 10px;border-radius:999px}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}@media(max-width:620px){.row3{grid-template-columns:minmax(0,1fr)}}
+
+.hero-v{aspect-ratio:1/1}.hero-v canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
+.hero-v canvas:active{cursor:grabbing}.hero-v .h3dfb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s}
+.hero-v.ready .h3dfb{opacity:0}.hlab{position:absolute;top:18px;font-size:12.5px;font-weight:600;color:var(--soft);background:var(--card);border:1px solid var(--line);padding:5px 10px;border-radius:999px;opacity:0;transition:opacity .6s}
+.hero-v.ready .hlab{opacity:1}.hlab.l{left:18px}.hlab.r{right:18px}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Avisé","description":"Présentoirs NFC programmés pour la fiche Google des commerces, et gestion des avis en option.","areaServed":"FR","makesOffer":[{"@type":"Offer","name":"Pack découverte","price":"49","priceCurrency":"EUR"},{"@type":"Offer","name":"Présentoir comptoir","price":"29","priceCurrency":"EUR"},{"@type":"Offer","name":"Pack restaurant","price":"79","priceCurrency":"EUR"}]}</script>
 </head>
@@ -383,7 +393,7 @@ nav a.l.on{color:var(--ink)}nav a.l.on::after{content:"";display:block;height:1.
     <div class="cta" style="margin-top:22px"><a class="btn" href="#packs">Choisir mon pack</a><a class="btn ghost" href="#recolte">Comment ça marche</a></div>
     <div class="proof">Dès 29 € · standard ou à votre nom · expédié sous 48 h</div>
   </div>
-  <div class="hero-v rv" id="heroV"><svg viewBox="0 0 320 220" role="img" aria-label="Un présentoir en plexiglas avec son affiche NFC"><ellipse cx="160" cy="204" rx="80" ry="9" fill="#000" opacity=".16"/><use class="v-std" href="#stdS" x="85" y="8" width="150" height="200"/><use class="v-per hv" href="#stdP" x="85" y="8" width="150" height="200"/></svg><span class="tap">Le client pose son téléphone : votre page d'avis s'ouvre</span></div>
+  <div class="hero-v rv" id="heroV"><img class="h3dfb" src="visuels/demo-perso-wood-3d.jpg" alt="Présentoir Avisé en bois avec affiche NFC personnalisée"><canvas id="h3d" aria-label="Présentoirs Avisé en 3D : faites-les tourner"></canvas><span class="hlab l">Socle bois · personnalisé</span><span class="hlab r">Plexiglas · standard</span><span class="tap">Faites-les tourner du doigt ↻</span></div>
 </div></header>
 
 <div class="mq" aria-hidden="true"><div id="mq"></div></div>
@@ -394,17 +404,17 @@ nav a.l.on{color:var(--ink)}nav a.l.on::after{content:"";display:block;height:1.
 <section class="band" id="packs"><div class="wrap">
   <div class="rv"><div class="kick">01 · Les packs</div><h2>Choisissez votre pack. <em>On le programme pour vous.</em></h2>
   <p class="lead">Chaque puce NFC est programmée pour <b style="color:var(--ink)">votre</b> fiche Google avant l'envoi. Vous recevez, vous posez, c'est prêt. Paiement unique, sans abonnement.</p>
-  <div class="vsw" role="radiogroup" aria-label="Version"><button type="button" role="radio" aria-checked="true" data-v="std">Standard<small>« Votre avis compte »</small></button><button type="button" role="radio" aria-checked="false" data-v="per">Personnalisé<small>votre nom et votre logo</small></button></div>
-  <p class="vnote" id="vnote">Design Avisé sobre, sans le nom de votre commerce. Programmé pour votre fiche comme la version personnalisée.</p></div>
+  <div class="sws"><div class="vsw msw" role="radiogroup" aria-label="Matière"><button type="button" role="radio" aria-checked="true" data-m="p">Plexiglas<small>transparent, épuré</small></button><button type="button" role="radio" aria-checked="false" data-m="b">Socle bois<small>chaleureux, premium</small></button></div><div class="vsw" role="radiogroup" aria-label="Version"><button type="button" role="radio" aria-checked="true" data-v="std">Standard<small>« Votre avis compte »</small></button><button type="button" role="radio" aria-checked="false" data-v="per">Personnalisé<small>votre nom et votre logo</small></button></div>
+  </div><p class="vnote" id="vnote">Design Avisé sobre, sans le nom de votre commerce. Programmé pour votre fiche comme la version personnalisée.</p></div>
   <div class="packs" id="packg">
-    <article class="pack rv"><div class="pv"><svg viewBox="0 0 320 220" role="img" aria-label="Un présentoir en plexiglas avec son affiche NFC"><ellipse cx="160" cy="204" rx="80" ry="9" fill="#000" opacity=".16"/><use class="v-std" href="#stdS" x="85" y="8" width="150" height="200"/><use class="v-per" href="#stdP" x="85" y="8" width="150" height="200"/></svg></div><h3>Le présentoir comptoir</h3><div class="tag">Bien en vue à la caisse, au moment de payer</div><div class="price"><b class="amt" data-s="29" data-p="39">29 €</b> une fois</div>
-      <ul><li>1 présentoir incliné en plexiglas, format A6 (carte postale)</li><li>1 affiche avec puce NFC intégrée, programmée pour votre fiche</li><li>QR code de secours sur l'affiche</li><li>Livraison incluse</li></ul>
+    <article class="pack rv"><div class="pv"><img class="pimg" loading="lazy" data-suf="" src="visuels/standard-acrylic-3d.jpg" alt="Un présentoir A6 au comptoir"></div><h3>Le présentoir comptoir</h3><div class="tag">Bien en vue à la caisse, au moment de payer</div><div class="price"><b class="amt" data-ps="29" data-pp="39" data-bs="39" data-bp="49">29 €</b> une fois</div>
+      <ul><li>1 présentoir A6 (carte postale), plexiglas ou socle bois</li><li>1 affiche avec puce NFC intégrée, programmée pour votre fiche</li><li>QR code de secours sur l'affiche</li><li>Livraison incluse</li></ul>
       <a class="btn ghost" href="#commande" data-pack="comptoir">Commander le présentoir</a></article>
-    <article class="pack rv mid"><span class="badge">Notre conseil</span><div class="pv"><svg viewBox="0 0 320 220" role="img" aria-label="Le pack découverte : un présentoir comptoir et quatre présentoirs de table"><g class="v-std"><use href="#stdS" x="110" y="4" width="100" height="134"/><use href="#stdS" x="18" y="112" width="62" height="84"/><use href="#stdS" x="88" y="124" width="62" height="84"/><use href="#stdS" x="170" y="124" width="62" height="84"/><use href="#stdS" x="240" y="112" width="62" height="84"/></g><g class="v-per"><use href="#stdP" x="110" y="4" width="100" height="134"/><use href="#stdP" x="18" y="112" width="62" height="84"/><use href="#stdP" x="88" y="124" width="62" height="84"/><use href="#stdP" x="170" y="124" width="62" height="84"/><use href="#stdP" x="240" y="112" width="62" height="84"/></g><g transform="translate(286 22)"><circle r="22" fill="var(--red)"/><text text-anchor="middle" y="6" font-family="Inter,sans-serif" font-weight="700" font-size="15" fill="#fff">×4</text></g></svg></div><h3>Le pack découverte</h3><div class="tag">Pour les cafés, boulangeries et petites salles</div><div class="price"><b class="amt" data-s="49" data-p="65">49 €</b> une fois</div>
+    <article class="pack rv mid"><span class="badge">Notre conseil</span><div class="pv"><img class="pimg" loading="lazy" data-suf="_5_78" src="visuels/standard_5_78-acrylic-3d.jpg" alt="Pack découverte : 5 présentoirs"><span class="cnt">×5</span></div><h3>Le pack découverte</h3><div class="tag">Pour les cafés, boulangeries et petites salles</div><div class="price"><b class="amt" data-ps="49" data-pp="65" data-bs="69" data-bp="85">49 €</b> une fois</div>
       <ul><li>1 présentoir comptoir pour la caisse</li><li>4 présentoirs de table (A6, format carte postale)</li><li>Puces NFC programmées pour votre fiche</li><li>Livraison incluse</li></ul>
       <a class="btn" href="#commande" data-pack="decouverte">Commander le pack découverte</a></article>
-    <article class="pack rv"><div class="pv"><svg viewBox="0 0 320 220" role="img" aria-label="Le pack restaurant : un présentoir de comptoir et dix présentoirs de table"><g class="v-std"><use href="#stdS" x="122" y="0" width="76" height="102"/><use href="#stdS" x="8" y="82" width="52" height="70"/><use href="#stdS" x="69" y="82" width="52" height="70"/><use href="#stdS" x="130" y="82" width="52" height="70"/><use href="#stdS" x="191" y="82" width="52" height="70"/><use href="#stdS" x="252" y="82" width="52" height="70"/><use href="#stdS" x="30" y="132" width="56" height="76"/><use href="#stdS" x="86" y="132" width="56" height="76"/><use href="#stdS" x="142" y="132" width="56" height="76"/><use href="#stdS" x="198" y="132" width="56" height="76"/><use href="#stdS" x="254" y="132" width="56" height="76"/></g><g class="v-per"><use href="#stdP" x="122" y="0" width="76" height="102"/><use href="#stdP" x="8" y="82" width="52" height="70"/><use href="#stdP" x="69" y="82" width="52" height="70"/><use href="#stdP" x="130" y="82" width="52" height="70"/><use href="#stdP" x="191" y="82" width="52" height="70"/><use href="#stdP" x="252" y="82" width="52" height="70"/><use href="#stdP" x="30" y="132" width="56" height="76"/><use href="#stdP" x="86" y="132" width="56" height="76"/><use href="#stdP" x="142" y="132" width="56" height="76"/><use href="#stdP" x="198" y="132" width="56" height="76"/><use href="#stdP" x="254" y="132" width="56" height="76"/></g><g transform="translate(286 22)"><circle r="22" fill="var(--red)"/><text text-anchor="middle" y="6" font-family="Inter,sans-serif" font-weight="700" font-size="15" fill="#fff">×10</text></g></svg></div><h3>Le pack restaurant</h3><div class="tag">Un présentoir sur chaque table, l'avis se laisse à table</div><div class="price"><b class="amt" data-s="79" data-p="99">79 €</b> une fois</div>
-      <ul><li>10 présentoirs de table (A6), avec puce NFC</li><li>1 présentoir comptoir pour la caisse</li><li>Table supplémentaire : 6 €</li><li>Livraison incluse</li></ul>
+    <article class="pack rv"><div class="pv"><img class="pimg" loading="lazy" data-suf="_7_104" src="visuels/standard_7_104-acrylic-3d.jpg" alt="Pack restaurant : 11 présentoirs"><span class="cnt">×11</span></div><h3>Le pack restaurant</h3><div class="tag">Un présentoir sur chaque table, l'avis se laisse à table</div><div class="price"><b class="amt" data-ps="79" data-pp="99" data-bs="119" data-bp="139">79 €</b> une fois</div>
+      <ul><li>10 présentoirs de table (A6), avec puce NFC</li><li>1 présentoir comptoir pour la caisse</li><li>Table supplémentaire : <span class="xt">6</span> €</li><li>Livraison incluse</li></ul>
       <a class="btn ghost" href="#commande" data-pack="restaurant">Commander le pack restaurant</a></article>
   </div>
   <p class="rv permsg">Personnalisé : on vous envoie la maquette par e-mail avant l'impression, vous validez, puis on imprime.</p>
@@ -440,7 +450,8 @@ nav a.l.on{color:var(--ink)}nav a.l.on::after{content:"";display:block;height:1.
   <p class="lead">Dites-nous quel pack et pour quel établissement. On retrouve votre fiche Google, on vous envoie la facture, et votre pack part sous 48 h après le paiement.</p>
   <ol class="osteps"><li><b>Vous commandez</b> ici, en une minute.</li><li><b>On vous envoie la facture</b> sous 24 h, paiement par virement.</li><li><b>On programme</b> vos présentoirs pour votre fiche Google.</li><li><b>Vous recevez</b> votre pack par La Poste, prêt à poser.</li></ol></div>
   <form class="form rv" id="orderf">
-    <div class="row2"><div><label for="op">Votre pack</label><select id="op" name="pack"><option value="comptoir">Présentoir comptoir</option><option value="decouverte" selected>Pack découverte</option><option value="restaurant">Pack restaurant</option></select></div>
+    <div class="row3"><div><label for="op">Votre pack</label><select id="op" name="pack"><option value="comptoir">Présentoir comptoir</option><option value="decouverte" selected>Pack découverte</option><option value="restaurant">Pack restaurant</option></select></div>
+    <div><label for="om2">Matière</label><select id="om2" name="matiere"><option value="p">Plexiglas</option><option value="b">Socle bois</option></select></div>
     <div><label for="ov2">Version</label><select id="ov2" name="version"><option value="std">Standard</option><option value="per">Personnalisée (nom et logo)</option></select></div></div>
     <div id="oqw" hidden><label for="oq">Nombre de tables équipées (10 incluses, 6 € la table en plus)</label><input id="oq" name="tables" type="number" min="10" max="80" value="10"></div>
     <div class="row2"><div><label for="on">Établissement</label><input id="on" name="etablissement" required></div><div><label for="ov">Ville</label><input id="ov" name="ville" required></div></div>
@@ -576,19 +587,27 @@ $('auditf').addEventListener('submit',async e=>{e.preventDefault();const f=e.tar
  finally{btn.disabled=false;}});
 
 
-const PR={decouverte:{n:"Pack découverte",std:49,per:65},comptoir:{n:"Présentoir comptoir",std:29,per:39},restaurant:{n:"Pack restaurant",std:79,per:99}};
-const upd=()=>{const p=$('op').value,v=$('ov2').value,r=p==='restaurant';$('oqw').hidden=!r;$('operso').hidden=v!=='per';const q=Math.max(10,parseInt($('oq').value)||10);$('ot').textContent=(PR[p][v]+(r?(q-10)*6:0))+' €';};
-$('op').addEventListener('change',upd);$('ov2').addEventListener('change',upd);$('oq').addEventListener('input',upd);
-const setV=v=>{$('packs').classList.toggle('per',v==='per');document.querySelectorAll('.vsw button').forEach(b=>b.setAttribute('aria-checked',b.dataset.v===v));
- document.querySelectorAll('#packg .amt').forEach(a=>a.textContent=a.dataset[v==='per'?'p':'s']+' €');
- $('vnote').textContent=v==='per'?"Le nom et le logo de votre commerce sur chaque affiche. Maquette envoyée pour validation avant l'impression.":"Design Avisé sobre, sans le nom de votre commerce. Programmé pour votre fiche comme la version personnalisée.";
- $('ov2').value=v;upd();};
-document.querySelectorAll('.vsw button').forEach(b=>b.addEventListener('click',()=>setV(b.dataset.v)));
+const PR={decouverte:{n:"Pack découverte",p:{std:49,per:65},b:{std:69,per:85}},comptoir:{n:"Présentoir comptoir",p:{std:29,per:39},b:{std:39,per:49}},restaurant:{n:"Pack restaurant",p:{std:79,per:99},b:{std:119,per:139}}};
+const XT={p:6,b:9};
+const upd=()=>{const p=$('op').value,v=$('ov2').value,r=p==='restaurant';$('oqw').hidden=!r;$('operso').hidden=v!=='per';const q=Math.max(10,parseInt($('oq').value)||10);const mm=$('om2').value;$('ot').textContent=(PR[p][mm][v]+(r?(q-10)*XT[mm]:0))+' €';};
+$('op').addEventListener('change',upd);$('ov2').addEventListener('change',upd);$('om2').addEventListener('change',upd);$('oq').addEventListener('input',upd);
+let curV='std',curM='p';
+const paint=()=>{$('packs').classList.toggle('per',curV==='per');
+ document.querySelectorAll('.vsw:not(.msw) button').forEach(b=>b.setAttribute('aria-checked',b.dataset.v===curV));
+ document.querySelectorAll('.msw button').forEach(b=>b.setAttribute('aria-checked',b.dataset.m===curM));
+ document.querySelectorAll('#packg .amt').forEach(a=>a.textContent=a.dataset[curM+(curV==='per'?'p':'s')]+' €');
+ document.querySelectorAll('#packg .xt').forEach(x=>x.textContent=XT[curM]);
+ document.querySelectorAll('#packg .pimg').forEach(im=>{im.src='visuels/'+(curV==='per'?'demo-perso':'standard')+im.dataset.suf+'-'+(curM==='b'?'wood':'acrylic')+'-3d.jpg'});
+ $('vnote').textContent=(curM==='b'?'Socle en bois massif et double plaque acrylique. ':'Plexiglas transparent sur pied en T. ')+(curV==='per'?"Le nom de votre commerce sur chaque affiche, maquette envoyée avant l'impression.":"Design Avisé sobre, « Votre avis compte ».");
+ $('ov2').value=curV;$('om2').value=curM;upd();};
+const setV=v=>{curV=v;paint()};const setM=m=>{curM=m;paint()};
+document.querySelectorAll('.msw button').forEach(b=>b.addEventListener('click',()=>setM(b.dataset.m)));
+document.querySelectorAll('.vsw:not(.msw) button').forEach(b=>b.addEventListener('click',()=>setV(b.dataset.v)));
 document.querySelectorAll('[data-pack]').forEach(a=>a.addEventListener('click',()=>{$('op').value=a.dataset.pack;upd();setTimeout(()=>$('on').focus({preventScroll:true}),600);}));
 upd();
 $('orderf').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,n=$('on').value.trim(),ok=$('ook'),btn=f.querySelector('button:not([type])');ok.style.display='block';
  const r=$('op').value==='restaurant';
- const txt=`Commande Avisé\nPack : ${PR[$('op').value].n} · ${$('ov2').value==='per'?'personnalisé':'standard'}${r?' · '+$('oq').value+' tables':''}\nTotal : ${$('ot').textContent}\nÉtablissement : ${n}\nVille : ${$('ov').value}\nLivraison : ${$('oa').value}\nContact : ${$('oc').value}${$('om').value?'\nPrécision : '+$('om').value:''}`;
+ const txt=`Commande Avisé\nPack : ${PR[$('op').value].n} · ${$('om2').value==='b'?'socle bois':'plexiglas'} · ${$('ov2').value==='per'?'personnalisé':'standard'}${r?' · '+$('oq').value+' tables':''}\nTotal : ${$('ot').textContent}\nÉtablissement : ${n}\nVille : ${$('ov').value}\nLivraison : ${$('oa').value}\nContact : ${$('oc').value}${$('om').value?'\nPrécision : '+$('om').value:''}`;
  const fallback=msg=>{ok.textContent='';const p=document.createElement('p');p.textContent=msg;const w=document.createElement('a');w.className='btn';w.href=WA+'?text='+encodeURIComponent(txt);w.target='_blank';w.rel='noopener';w.textContent='Envoyer sur WhatsApp';
   const m=document.createElement('a');m.className='btn ghost';m.href=`mailto:${CONTACT.email}?subject=${encodeURIComponent('Commande : '+n)}&body=${encodeURIComponent(txt)}`;m.textContent='Envoyer par e-mail';
   const d=document.createElement('div');d.style.cssText='display:flex;gap:10px;flex-wrap:wrap;margin-top:10px';d.append(w,m);ok.append(p,d);};
@@ -679,6 +698,16 @@ addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);
 if(matchMedia('(pointer:fine)').matches)sec.addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5)*2;my=(e.clientY/innerHeight-.5)*2;draw(sp)});
 btns.forEach((b,i)=>b.addEventListener('click',()=>{const h=sec.offsetHeight-innerHeight;scrollTo({top:sec.offsetTop+h*(i/5+.1),behavior:'smooth'})}));
 measure();sp=target;draw(sp);})();
+</script>
+<script type="importmap">{"imports":{"three":"./3d/three.module.js"}}</script>
+<script type="module">
+const box=document.getElementById('heroV'),cv=document.getElementById('h3d');
+const ok=(()=>{try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'))}catch(e){return false}})();
+if(ok&&box){const io=new IntersectionObserver(async es=>{if(!es[0].isIntersecting)return;io.disconnect();
+ try{const {mount}=await import('./3d/stand3d.js');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  await mount(cv,{kind:'both',posters:{wood:'visuels/demo-perso.png',acrylic:'visuels/standard.png'},interactive:true,autoRotate:!reduce,camX:0,camY:12,camZ:50});
+  box.classList.add('ready');}catch(e){console.warn('3D indisponible',e)}});io.observe(box);}
 </script>
 </body>
 </html>

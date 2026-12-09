@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:radial-gradient(circle at 50% 35%,#fbf3e6,#e9dcc8);width:1600px;height:1200px;overflow:hidden}canvas{width:1600px;height:1200px;display:block}</style>
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script></head><body><canvas id="c"></canvas>
+<script type="module">
+import {mount} from './stand3d.js';
+const q=new URLSearchParams(location.search);
+const kind=q.get('kind')||'wood';const p='../visuels/'+(q.get('id')||'demo-perso')+'.png';
+const s=await mount(document.getElementById('c'),{posters:{wood:p,acrylic:p},kind,still:true,camX:+(q.get('cx')||11),camY:+(q.get('cy')||(+(q.get('n')||1)>1?17:12)),camZ:+(q.get('cz')||36),count:+(q.get('n')||1)});
+s.render();window.__done=true;
+</script></body></html>
