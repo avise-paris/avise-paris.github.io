@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Avisé · Cartes NFC avis Google, programmées pour votre commerce</title>
 <meta property="og:type" content="website"><meta property="og:title" content="Avisé · Plus d'avis Google, en un geste">
-<meta property="og:description" content="Cartes et présentoirs NFC programmés pour votre fiche Google : le client pose son téléphone, votre page d'avis s'ouvre. Dès 29 €, sans abonnement, livraison incluse.">
+<meta property="og:description" content="Cartes et présentoirs NFC programmés pour votre fiche Google : le client pose son téléphone, votre page d'avis s'ouvre. Dès 25 €, sans abonnement, livraison incluse.">
 <meta property="og:image" content="https://avise-paris.github.io/og.png"><meta property="og:url" content="https://avise-paris.github.io/"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#100c0a">
-<meta name="description" content="Cartes NFC, pack comptoir et pack restaurant programmés pour votre fiche Google. Dès 29 €, paiement unique, livraison incluse. Option : gestion de vos avis.">
+<meta name="description" content="Cartes NFC, présentoir comptoir et pack restaurant programmés pour votre fiche Google, standard ou personnalisés. Dès 25 €, paiement unique, livraison incluse. Option : gestion de vos avis.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -327,38 +327,43 @@ nav a.l.on{color:var(--ink)}nav a.l.on::after{content:"";display:block;height:1.
 .upsell{margin-top:36px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 26px}
 .upsell p{margin:0;max-width:640px}
 @media(max-width:980px){.packs{grid-template-columns:minmax(0,1fr)}.hero-v{max-width:520px;margin:0 auto;width:100%}}
+
+.vsw{display:inline-flex;gap:6px;margin-top:22px;padding:6px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.vsw button{border:0;background:transparent;color:var(--soft);font:600 15px Inter,sans-serif;padding:10px 20px;border-radius:999px;cursor:pointer;display:flex;flex-direction:column;align-items:center;line-height:1.2}
+.vsw button small{font-weight:400;font-size:12px;opacity:.8}
+.vsw button[aria-checked="true"]{background:var(--ink);color:var(--bg)}
+.vsw button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.vnote{margin-top:10px;font-size:14px;color:var(--soft)}
+.permsg{margin-top:18px;font-size:14px;color:var(--soft);display:none}
+#packs.per .permsg{display:block}
+.v-per{display:none}#packs.per .v-std{display:none}#packs.per .v-per{display:inline}
+#heroV .hv{display:none}
+@media(max-width:620px){.vsw{display:flex}.vsw button{flex:1;padding:10px 8px}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Avisé","description":"Cartes et présentoirs NFC programmés pour la fiche Google des commerces, et gestion des avis en option.","areaServed":"FR","makesOffer":[{"@type":"Offer","name":"Carte NFC","price":"29","priceCurrency":"EUR"},{"@type":"Offer","name":"Pack comptoir","price":"49","priceCurrency":"EUR"},{"@type":"Offer","name":"Pack restaurant","price":"99","priceCurrency":"EUR"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Avisé","description":"Cartes et présentoirs NFC programmés pour la fiche Google des commerces, et gestion des avis en option.","areaServed":"FR","makesOffer":[{"@type":"Offer","name":"Duo de cartes NFC","price":"25","priceCurrency":"EUR"},{"@type":"Offer","name":"Présentoir comptoir","price":"29","priceCurrency":"EUR"},{"@type":"Offer","name":"Pack restaurant","price":"79","priceCurrency":"EUR"}]}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
- <symbol id="crd" viewBox="0 0 170 108">
-  <rect width="170" height="108" rx="10" fill="#241914"/>
-  <rect x=".75" y=".75" width="168.5" height="106.5" rx="9.3" fill="none" stroke="#fff" stroke-opacity=".1"/>
-  <text x="14" y="21" font-family="Inter,sans-serif" font-size="7" font-weight="600" letter-spacing="1.2" fill="#f4ece1" fill-opacity=".55">VOTRE COMMERCE</text>
-  <circle cx="24" cy="56" r="3.4" fill="#e8b53a"/>
-  <g fill="none" stroke="#e8b53a" stroke-width="3" stroke-linecap="round"><path d="M31 49a10 10 0 0 1 0 14"/><path d="M38 43a19 19 0 0 1 0 26"/><path d="M45 37a28 28 0 0 1 0 38"/></g>
-  <text x="62" y="55" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="17" textLength="94" lengthAdjust="spacingAndGlyphs" fill="#f4ece1">Votre avis compte</text>
-  <text x="62" y="70" font-family="Inter,sans-serif" font-size="6" textLength="94" lengthAdjust="spacingAndGlyphs" fill="#f4ece1" fill-opacity=".7">APPROCHEZ VOTRE TÉLÉPHONE</text>
-  <rect x="138" y="78" width="20" height="20" rx="2.5" fill="#f4ece1"/>
-  <path fill="#241914" d="M140 80h6v6h-6zM150 80h6v6h-6zM140 90h6v6h-6zM148 88h2v2h-2zM151 91h3v3h-3zM148 94h2v2h-2zM154 88h2v3h-2z"/>
- </symbol>
- <symbol id="crdv" viewBox="0 0 74 105">
-  <rect width="74" height="105" rx="6" fill="#241914"/>
-  <text x="37" y="14" text-anchor="middle" font-family="Inter,sans-serif" font-size="4.4" font-weight="600" letter-spacing=".8" fill="#f4ece1" fill-opacity=".55">VOTRE COMMERCE</text>
-  <circle cx="27" cy="36" r="2.4" fill="#e8b53a"/>
-  <g fill="none" stroke="#e8b53a" stroke-width="2.2" stroke-linecap="round"><path d="M32 31a7 7 0 0 1 0 10"/><path d="M37 27a13 13 0 0 1 0 18"/><path d="M42 23a19 19 0 0 1 0 26"/></g>
-  <text x="37" y="64" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="10.5" fill="#f4ece1">Votre avis</text>
-  <text x="37" y="75" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="10.5" fill="#f4ece1">compte</text>
-  <rect x="29" y="83" width="16" height="16" rx="2" fill="#f4ece1"/>
-  <path fill="#241914" d="M31 85h5v5h-5zM38 85h5v5h-5zM31 92h5v5h-5zM38 92h2v2h-2zM41 95h2v2h-2z"/>
- </symbol>
- <symbol id="std" viewBox="0 0 90 120">
-  <path d="M8 112 L82 112 L86 118 L4 118 Z" fill="#cfe3f2" fill-opacity=".55" stroke="#9fb6c8" stroke-opacity=".8"/>
-  <path d="M16 6 L74 6 L82 112 L8 112 Z" fill="#dff0fb" fill-opacity=".35" stroke="#9fb6c8" stroke-opacity=".9"/>
-  <use href="#crdv" x="13" y="10" width="64" height="94" transform="matrix(1 0 0 1 0 0)"/>
-  <path d="M20 8 L28 8 L18 110 L11 110 Z" fill="#fff" fill-opacity=".35"/>
- </symbol>
+ <symbol id="crdS" viewBox="0 0 170 108"><rect width="170" height="108" rx="10" fill="#241914"/><circle cx="24" cy="54" r="3.4" fill="#e8b53a"/><g fill="none" stroke="#e8b53a" stroke-width="3" stroke-linecap="round"><path d="M31 47a10 10 0 0 1 0 14"/><path d="M38 41a19 19 0 0 1 0 26"/><path d="M45 35a28 28 0 0 1 0 38"/></g>
+  <text x="62" y="53" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="17" textLength="94" lengthAdjust="spacingAndGlyphs" fill="#f4ece1">Votre avis compte</text>
+  <text x="62" y="68" font-family="Inter,sans-serif" font-size="6" textLength="94" lengthAdjust="spacingAndGlyphs" fill="#f4ece1" fill-opacity=".7">APPROCHEZ VOTRE TÉLÉPHONE</text><rect x="138" y="78" width="20" height="20" rx="2" fill="#f4ece1"/><path fill="#241914" transform="translate(138 78) scale(1.0)" d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM10 10h2v2h-2zM13 13h3v3h-3zM10 16h2v2h-2zM16 10h2v3h-2z"/></symbol>
+ <symbol id="crdP" viewBox="0 0 170 108"><rect width="170" height="108" rx="10" fill="#241914"/><g transform="translate(22 20)"><circle r="10" fill="#b0241b"/><text text-anchor="middle" y="3.5999999999999996" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="10" fill="#f4ece1">PC</text></g>
+  <text x="38" y="24" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" letter-spacing="1" fill="#f4ece1">LE PETIT COMPTOIR</text><circle cx="24" cy="62" r="3.06" fill="#e8b53a"/><g fill="none" stroke="#e8b53a" stroke-width="2.8" stroke-linecap="round"><path d="M30.3 55.7a9.0 9.0 0 0 1 0 12.6"/><path d="M36.6 50.3a17.1 17.1 0 0 1 0 23.400000000000002"/><path d="M42.900000000000006 44.9a25.2 25.2 0 0 1 0 34.2"/></g>
+  <text x="62" y="62" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="16" textLength="92" lengthAdjust="spacingAndGlyphs" fill="#f4ece1">Votre avis compte</text>
+  <text x="62" y="76" font-family="Inter,sans-serif" font-size="6" textLength="92" lengthAdjust="spacingAndGlyphs" fill="#f4ece1" fill-opacity=".7">APPROCHEZ VOTRE TÉLÉPHONE</text><rect x="138" y="80" width="20" height="20" rx="2" fill="#f4ece1"/><path fill="#241914" transform="translate(138 80) scale(1.0)" d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM10 10h2v2h-2zM13 13h3v3h-3zM10 16h2v2h-2zM16 10h2v3h-2z"/></symbol>
+ <symbol id="affS" viewBox="0 0 105 148"><rect width="105" height="148" rx="4" fill="#fffaf2"/><rect width="105" height="40" rx="4" fill="#241914"/><rect y="36" width="105" height="4" fill="#241914"/>
+  <text x="52.5" y="25" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="15" fill="#f4ece1">Votre avis compte</text>
+  <g transform="translate(-6 0)"><circle cx="44" cy="74" r="3.57" fill="#b0241b"/><g fill="none" stroke="#b0241b" stroke-width="3.2" stroke-linecap="round"><path d="M51.35 66.65a10.5 10.5 0 0 1 0 14.700000000000001"/><path d="M58.7 60.35a19.95 19.95 0 0 1 0 27.3"/><path d="M66.05 54.05a29.400000000000002 29.400000000000002 0 0 1 0 39.9"/></g></g>
+  <text x="52.5" y="112" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.4" font-weight="600" fill="#241914">Approchez votre téléphone ici</text>
+  <text x="52.5" y="121" text-anchor="middle" font-family="Inter,sans-serif" font-size="5.2" fill="#6a5d53">ou scannez le code</text><rect x="44" y="125" width="17" height="17" rx="2" fill="#efe6d8"/><path fill="#241914" transform="translate(44 125) scale(0.85)" d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM10 10h2v2h-2zM13 13h3v3h-3zM10 16h2v2h-2zM16 10h2v3h-2z"/></symbol>
+ <symbol id="affP" viewBox="0 0 105 148"><rect width="105" height="148" rx="4" fill="#fffaf2"/><rect width="105" height="40" rx="4" fill="#241914"/><rect y="36" width="105" height="4" fill="#241914"/>
+  <g transform="translate(22 20)"><circle r="10" fill="#b0241b"/><text text-anchor="middle" y="3.5999999999999996" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="10" fill="#f4ece1">PC</text></g><text x="36" y="18" font-family="Inter,sans-serif" font-size="7" font-weight="700" letter-spacing=".6" fill="#f4ece1">LE PETIT</text><text x="36" y="27" font-family="Inter,sans-serif" font-size="7" font-weight="700" letter-spacing=".6" fill="#f4ece1">COMPTOIR</text>
+  <text x="52.5" y="58" text-anchor="middle" font-family="'Instrument Serif',Georgia,serif" font-style="italic" font-size="13" fill="#241914">Votre avis compte</text>
+  <g transform="translate(-6 8)"><circle cx="44" cy="74" r="3.06" fill="#b0241b"/><g fill="none" stroke="#b0241b" stroke-width="3" stroke-linecap="round"><path d="M50.3 67.7a9.0 9.0 0 0 1 0 12.6"/><path d="M56.6 62.3a17.1 17.1 0 0 1 0 23.400000000000002"/><path d="M62.900000000000006 56.9a25.2 25.2 0 0 1 0 34.2"/></g></g>
+  <text x="52.5" y="112" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.4" font-weight="600" fill="#241914">Approchez votre téléphone ici</text>
+  <text x="52.5" y="121" text-anchor="middle" font-family="Inter,sans-serif" font-size="5.2" fill="#6a5d53">ou scannez le code</text><rect x="44" y="125" width="17" height="17" rx="2" fill="#efe6d8"/><path fill="#241914" transform="translate(44 125) scale(0.85)" d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM10 10h2v2h-2zM13 13h3v3h-3zM10 16h2v2h-2zM16 10h2v3h-2z"/></symbol>
+ <symbol id="stdS" viewBox="0 0 90 120"><path d="M8 112 L82 112 L86 118 L4 118 Z" fill="#cfe3f2" fill-opacity=".6" stroke="#9fb6c8"/><path d="M16 6 L74 6 L82 112 L8 112 Z" fill="#dff0fb" fill-opacity=".35" stroke="#9fb6c8"/><use href="#affS" x="14" y="10" width="62" height="96"/><path d="M20 8 L28 8 L18 110 L11 110 Z" fill="#fff" fill-opacity=".35"/></symbol>
+ <symbol id="stdP" viewBox="0 0 90 120"><path d="M8 112 L82 112 L86 118 L4 118 Z" fill="#cfe3f2" fill-opacity=".6" stroke="#9fb6c8"/><path d="M16 6 L74 6 L82 112 L8 112 Z" fill="#dff0fb" fill-opacity=".35" stroke="#9fb6c8"/><use href="#affP" x="14" y="10" width="62" height="96"/><path d="M20 8 L28 8 L18 110 L11 110 Z" fill="#fff" fill-opacity=".35"/></symbol>
 </defs></svg>
 <a class="skip" href="#packs">Aller au contenu</a>
 <nav><div class="wrap">
@@ -373,16 +378,12 @@ nav a.l.on{color:var(--ink)}nav a.l.on::after{content:"";display:block;height:1.
   <div class="rv">
     <div class="kick">Cartes et présentoirs NFC · Avis Google · Livrés partout en France</div>
     <h1>Plus d'avis Google, <em>en un geste.</em></h1>
-    <p class="lead">Une carte NFC programmée pour <b style="color:var(--ink)">votre</b> fiche Google. Le client pose son téléphone dessus, votre page d'avis s'ouvre. Livrée prête à poser, dès 29 €, sans abonnement.</p>
+    <p class="lead">Des cartes et présentoirs NFC programmés pour <b style="color:var(--ink)">votre</b> fiche Google. Le client pose son téléphone dessus, votre page d'avis s'ouvre. Livré prêt à poser, dès 25 €, sans abonnement.</p>
     <ul class="chips"><li>Programmée pour votre fiche</li><li>iPhone et Android</li><li>QR code de secours</li><li>Paiement unique</li><li>Livraison incluse</li></ul>
     <div class="cta" style="margin-top:22px"><a class="btn" href="#packs">Choisir mon pack</a><a class="btn ghost" href="#recolte">Comment ça marche</a></div>
-    <div class="proof">Dès 29 € · expédiée sous 48 h · carte défectueuse remplacée gratuitement</div>
+    <div class="proof">Dès 25 € · standard ou à votre nom · expédié sous 48 h</div>
   </div>
-  <div class="hero-v rv"><svg viewBox="0 0 320 220" role="img" aria-label="Une carte NFC sur son présentoir en plexiglas"><ellipse cx="160" cy="200" rx="104" ry="11" fill="#000" opacity=".18"/>
-<path d="M62 192 L258 192 L268 202 L52 202 Z" fill="#cfe3f2" fill-opacity=".6" stroke="#9fb6c8"/>
-<path d="M80 34 L240 34 L258 192 L62 192 Z" fill="#dff0fb" fill-opacity=".35" stroke="#9fb6c8"/>
-<use href="#crd" x="78" y="74" width="164" height="104"/>
-<path d="M88 38 L104 38 L84 188 L70 188 Z" fill="#fff" fill-opacity=".35"/></svg><span class="tap">Le client pose son téléphone : votre page d'avis s'ouvre</span></div>
+  <div class="hero-v rv" id="heroV"><svg viewBox="0 0 320 220" role="img" aria-label="Un présentoir en plexiglas avec son affiche NFC"><ellipse cx="160" cy="204" rx="80" ry="9" fill="#000" opacity=".16"/><use class="v-std" href="#stdS" x="85" y="8" width="150" height="200"/><use class="v-per hv" href="#stdP" x="85" y="8" width="150" height="200"/></svg><span class="tap">Le client pose son téléphone : votre page d'avis s'ouvre</span></div>
 </div></header>
 
 <div class="mq" aria-hidden="true"><div id="mq"></div></div>
@@ -392,26 +393,22 @@ nav a.l.on{color:var(--ink)}nav a.l.on::after{content:"";display:block;height:1.
 
 <section class="band" id="packs"><div class="wrap">
   <div class="rv"><div class="kick">01 · Les packs</div><h2>Choisissez votre pack. <em>On le programme pour vous.</em></h2>
-  <p class="lead">Chaque carte est programmée pour <b style="color:var(--ink)">votre</b> fiche Google avant l'envoi. Vous la recevez, vous la posez, c'est prêt. Paiement unique, sans abonnement.</p></div>
-  <div class="packs">
-    <article class="pack rv"><div class="pv"><svg viewBox="0 0 320 220" role="img" aria-label="Une carte NFC Avisé, posée à plat"><ellipse cx="160" cy="186" rx="118" ry="14" fill="#000" opacity=".18"/><g transform="rotate(-8 160 110)"><use href="#crd" x="45" y="45" width="230" height="146"/></g></svg></div><h3>La carte NFC</h3><div class="tag">Pour la caisse, l'accueil ou la vitrine</div><div class="price"><b class="amt">29 €</b> une fois</div>
-      <ul><li>1 carte NFC programmée pour votre fiche Google</li><li>QR code de secours imprimé dessus</li><li>Format carte bancaire, se glisse partout</li><li>Livraison incluse</li></ul>
-      <a class="btn ghost" href="#commande" data-pack="Carte NFC (29 €)">Commander la carte</a></article>
-    <article class="pack rv mid"><span class="badge">Notre conseil</span><div class="pv"><svg viewBox="0 0 320 220" role="img" aria-label="Une carte NFC sur son présentoir en plexiglas"><ellipse cx="160" cy="200" rx="104" ry="11" fill="#000" opacity=".18"/>
-<path d="M62 192 L258 192 L268 202 L52 202 Z" fill="#cfe3f2" fill-opacity=".6" stroke="#9fb6c8"/>
-<path d="M80 34 L240 34 L258 192 L62 192 Z" fill="#dff0fb" fill-opacity=".35" stroke="#9fb6c8"/>
-<use href="#crd" x="78" y="74" width="164" height="104"/>
-<path d="M88 38 L104 38 L84 188 L70 188 Z" fill="#fff" fill-opacity=".35"/></svg></div><h3>Le pack comptoir</h3><div class="tag">La carte, bien en vue, à côté de la caisse</div><div class="price"><b class="amt">49 €</b> une fois</div>
-      <ul><li>1 carte NFC programmée pour votre fiche</li><li>1 présentoir incliné en plexiglas transparent</li><li>Se voit au moment de payer, quand le client est content</li><li>Livraison incluse</li></ul>
-      <a class="btn" href="#commande" data-pack="Pack comptoir (49 €)">Commander le pack comptoir</a></article>
-    <article class="pack rv"><div class="pv"><svg viewBox="0 0 320 220" role="img" aria-label="Le pack restaurant : un présentoir de comptoir et cinq présentoirs de table"><ellipse cx="160" cy="204" rx="140" ry="10" fill="#000" opacity=".15"/>
-<g transform="translate(96 8) scale(.62)"><path d="M62 192 L258 192 L268 202 L52 202 Z" fill="#cfe3f2" fill-opacity=".6" stroke="#9fb6c8"/><path d="M80 34 L240 34 L258 192 L62 192 Z" fill="#dff0fb" fill-opacity=".35" stroke="#9fb6c8"/><use href="#crd" x="78" y="74" width="164" height="104"/></g>
-<use href="#std" x="14" y="104" width="62" height="84"/><use href="#std" x="74" y="112" width="62" height="84"/><use href="#std" x="134" y="118" width="62" height="84"/><use href="#std" x="194" y="112" width="62" height="84"/><use href="#std" x="254" y="104" width="62" height="84"/>
-<g transform="translate(266 16)"><circle r="22" fill="var(--red)"/><text text-anchor="middle" y="6" font-family="Inter,sans-serif" font-weight="700" font-size="16" fill="#fff">×5</text></g></svg></div><h3>Le pack restaurant</h3><div class="tag">Une carte sur chaque table, l'avis se laisse à table</div><div class="price"><b class="amt">99 €</b> une fois</div>
-      <ul><li>5 présentoirs de table en plexiglas, avec carte NFC</li><li>1 pack comptoir pour la caisse</li><li>Table supplémentaire : 12 €</li><li>Livraison incluse</li></ul>
-      <a class="btn ghost" href="#commande" data-pack="Pack restaurant (99 €)">Commander le pack restaurant</a></article>
+  <p class="lead">Chaque puce NFC est programmée pour <b style="color:var(--ink)">votre</b> fiche Google avant l'envoi. Vous recevez, vous posez, c'est prêt. Paiement unique, sans abonnement.</p>
+  <div class="vsw" role="radiogroup" aria-label="Version"><button type="button" role="radio" aria-checked="true" data-v="std">Standard<small>« Votre avis compte »</small></button><button type="button" role="radio" aria-checked="false" data-v="per">Personnalisé<small>votre nom et votre logo</small></button></div>
+  <p class="vnote" id="vnote">Design Avisé sobre, sans le nom de votre commerce. Programmé pour votre fiche comme la version personnalisée.</p></div>
+  <div class="packs" id="packg">
+    <article class="pack rv"><div class="pv"><svg viewBox="0 0 320 220" role="img" aria-label="Deux cartes NFC"><g class="v-std"><g transform="rotate(-10 150 120)"><use href="#crdS" x="30" y="52" width="200" height="127"/></g><g transform="rotate(5 190 110)"><use href="#crdS" x="96" y="40" width="200" height="127"/></g></g><g class="v-per"><g transform="rotate(-10 150 120)"><use href="#crdP" x="30" y="52" width="200" height="127"/></g><g transform="rotate(5 190 110)"><use href="#crdP" x="96" y="40" width="200" height="127"/></g></g></svg></div><h3>Le duo de cartes NFC</h3><div class="tag">Pour la caisse, l'accueil ou à glisser avec l'addition</div><div class="price"><b class="amt" data-s="25" data-p="35">25 €</b> les 2 cartes</div>
+      <ul><li>2 cartes NFC format carte bancaire</li><li>Programmées pour votre fiche Google</li><li>QR code de secours au dos</li><li>Livraison incluse</li></ul>
+      <a class="btn ghost" href="#commande" data-pack="duo">Commander le duo</a></article>
+    <article class="pack rv mid"><span class="badge">Notre conseil</span><div class="pv"><svg viewBox="0 0 320 220" role="img" aria-label="Un présentoir en plexiglas avec son affiche NFC"><ellipse cx="160" cy="204" rx="80" ry="9" fill="#000" opacity=".16"/><use class="v-std" href="#stdS" x="85" y="8" width="150" height="200"/><use class="v-per" href="#stdP" x="85" y="8" width="150" height="200"/></svg></div><h3>Le présentoir comptoir</h3><div class="tag">Bien en vue à la caisse, au moment de payer</div><div class="price"><b class="amt" data-s="29" data-p="39">29 €</b> une fois</div>
+      <ul><li>1 présentoir incliné en plexiglas transparent</li><li>1 affiche avec puce NFC intégrée, programmée pour votre fiche</li><li>QR code de secours sur l'affiche</li><li>Livraison incluse</li></ul>
+      <a class="btn" href="#commande" data-pack="comptoir">Commander le présentoir</a></article>
+    <article class="pack rv"><div class="pv"><svg viewBox="0 0 320 220" role="img" aria-label="Le pack restaurant : un présentoir de comptoir et dix présentoirs de table"><g class="v-std"><use href="#stdS" x="122" y="0" width="76" height="102"/><use href="#stdS" x="8" y="82" width="52" height="70"/><use href="#stdS" x="69" y="82" width="52" height="70"/><use href="#stdS" x="130" y="82" width="52" height="70"/><use href="#stdS" x="191" y="82" width="52" height="70"/><use href="#stdS" x="252" y="82" width="52" height="70"/><use href="#stdS" x="30" y="132" width="56" height="76"/><use href="#stdS" x="86" y="132" width="56" height="76"/><use href="#stdS" x="142" y="132" width="56" height="76"/><use href="#stdS" x="198" y="132" width="56" height="76"/><use href="#stdS" x="254" y="132" width="56" height="76"/></g><g class="v-per"><use href="#stdP" x="122" y="0" width="76" height="102"/><use href="#stdP" x="8" y="82" width="52" height="70"/><use href="#stdP" x="69" y="82" width="52" height="70"/><use href="#stdP" x="130" y="82" width="52" height="70"/><use href="#stdP" x="191" y="82" width="52" height="70"/><use href="#stdP" x="252" y="82" width="52" height="70"/><use href="#stdP" x="30" y="132" width="56" height="76"/><use href="#stdP" x="86" y="132" width="56" height="76"/><use href="#stdP" x="142" y="132" width="56" height="76"/><use href="#stdP" x="198" y="132" width="56" height="76"/><use href="#stdP" x="254" y="132" width="56" height="76"/></g><g transform="translate(286 22)"><circle r="22" fill="var(--red)"/><text text-anchor="middle" y="6" font-family="Inter,sans-serif" font-weight="700" font-size="15" fill="#fff">×10</text></g></svg></div><h3>Le pack restaurant</h3><div class="tag">Un présentoir sur chaque table, l'avis se laisse à table</div><div class="price"><b class="amt" data-s="79" data-p="99">79 €</b> une fois</div>
+      <ul><li>10 présentoirs de table en plexiglas, avec puce NFC</li><li>1 présentoir comptoir pour la caisse</li><li>Table supplémentaire : 6 €</li><li>Livraison incluse</li></ul>
+      <a class="btn ghost" href="#commande" data-pack="restaurant">Commander le pack restaurant</a></article>
   </div>
-  <ul class="gar rv"><li>Programmée pour votre fiche avant l'envoi</li><li>iPhone et Android, sans appli</li><li>QR code de secours</li><li>Carte défectueuse remplacée gratuitement</li><li>Expédiée sous 48 h</li></ul>
+  <p class="rv permsg">Personnalisé : on vous envoie la maquette par e-mail avant l'impression, vous validez, puis on imprime.</p>
+  <ul class="gar rv"><li>Programmé pour votre fiche avant l'envoi</li><li>iPhone et Android, sans appli</li><li>QR code de secours</li><li>Puce défectueuse remplacée gratuitement</li><li>Expédié sous 48 h</li></ul>
 </div></section>
 <section class="band alt" id="recolte"><div class="wrap ngrid">
   <div class="stage rv" id="stage"><div class="nfc" id="nfc">
@@ -443,14 +440,15 @@ nav a.l.on{color:var(--ink)}nav a.l.on::after{content:"";display:block;height:1.
   <p class="lead">Dites-nous quel pack et pour quel établissement. On retrouve votre fiche Google, on vous envoie la facture, et votre pack part sous 48 h après le paiement.</p>
   <ol class="osteps"><li><b>Vous commandez</b> ici, en une minute.</li><li><b>On vous envoie la facture</b> sous 24 h, paiement par virement.</li><li><b>On programme</b> vos cartes pour votre fiche Google.</li><li><b>Vous recevez</b> votre pack par La Poste, prêt à poser.</li></ol></div>
   <form class="form rv" id="orderf">
-    <label for="op">Votre pack</label><select id="op" name="pack"><option>Carte NFC (29 €)</option><option selected>Pack comptoir (49 €)</option><option>Pack restaurant (99 €)</option></select>
-    <div id="oqw" hidden><label for="oq">Nombre de tables équipées (5 inclus, 12 € la table en plus)</label><input id="oq" name="tables" type="number" min="5" max="60" value="5"></div>
+    <div class="row2"><div><label for="op">Votre pack</label><select id="op" name="pack"><option value="duo">Duo de cartes NFC</option><option value="comptoir" selected>Présentoir comptoir</option><option value="restaurant">Pack restaurant</option></select></div>
+    <div><label for="ov2">Version</label><select id="ov2" name="version"><option value="std">Standard</option><option value="per">Personnalisée (nom et logo)</option></select></div></div>
+    <div id="oqw" hidden><label for="oq">Nombre de tables équipées (10 incluses, 6 € la table en plus)</label><input id="oq" name="tables" type="number" min="10" max="80" value="10"></div>
     <div class="row2"><div><label for="on">Établissement</label><input id="on" name="etablissement" required></div><div><label for="ov">Ville</label><input id="ov" name="ville" required></div></div>
     <label for="oa">Adresse de livraison</label><input id="oa" name="adresse" required autocomplete="street-address">
     <label for="oc">Téléphone ou e-mail</label><input id="oc" name="contact" required>
     <label for="om">Une précision ? (facultatif)</label><textarea id="om" name="message" placeholder="Nom exact sur Google, plusieurs établissements…"></textarea>
     <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true"><input type="hidden" name="_subject" value="Nouvelle commande Avisé"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
-    <p class="ototal">Total : <b id="ot">49 €</b> · livraison incluse</p>
+    <p class="ototal">Total : <b id="ot">29 €</b> · livraison incluse</p><p class="note" id="operso" hidden>Après la commande, envoyez-nous votre logo par e-mail ou WhatsApp. On vous montre la maquette avant d'imprimer.</p>
     <button class="btn" style="width:100%;margin-top:8px">Commander</button>
     <p class="note" style="margin-top:12px">Rien n'est débité maintenant : vous payez à réception de la facture. Vos coordonnées servent uniquement à traiter votre commande.</p>
     <div class="ok" id="ook" role="status"></div>
@@ -480,7 +478,7 @@ nav a.l.on{color:var(--ink)}nav a.l.on::after{content:"";display:block;height:1.
   <div class="extras ex3">
     <div class="extra rv"><h3>Grand nettoyage de vos avis <span class="xp">49 €</span></h3><p>On passe en revue tous vos avis existants et on lance la procédure de retrait pour chacun de ceux qui enfreignent les règles. Prestation unique.</p></div>
     <div class="extra rv"><h3>Site internet ou menu en ligne <span class="xp">sur devis</span></h3><p>Pas de site ? On vous en fait un, rapide et soigné, avec votre menu, vos horaires et vos photos. Prestation unique.</p></div>
-    <div class="extra rv"><h3>Cartes et présentoirs NFC <span class="xp">dès 29 €</span></h3><p>Abonné ou pas, nos packs se commandent seuls : carte, pack comptoir ou pack restaurant. <a href="#packs">Voir les packs</a></p></div>
+    <div class="extra rv"><h3>Cartes et présentoirs NFC <span class="xp">dès 25 €</span></h3><p>Abonné ou pas, nos packs se commandent seuls : duo de cartes, présentoir comptoir ou pack restaurant. <a href="#packs">Voir les packs</a></p></div>
   </div>
 </div></section>
 
@@ -578,14 +576,19 @@ $('auditf').addEventListener('submit',async e=>{e.preventDefault();const f=e.tar
  finally{btn.disabled=false;}});
 
 
-const PRICE={"Carte NFC (29 €)":29,"Pack comptoir (49 €)":49,"Pack restaurant (99 €)":99};
-const upd=()=>{const p=$('op').value,r=p.startsWith('Pack restaurant');$('oqw').hidden=!r;const q=Math.max(5,parseInt($('oq').value)||5);$('ot').textContent=(PRICE[p]+(r?(q-5)*12:0))+' €';};
-$('op').addEventListener('change',upd);$('oq').addEventListener('input',upd);
+const PR={duo:{n:"Duo de cartes NFC",std:25,per:35},comptoir:{n:"Présentoir comptoir",std:29,per:39},restaurant:{n:"Pack restaurant",std:79,per:99}};
+const upd=()=>{const p=$('op').value,v=$('ov2').value,r=p==='restaurant';$('oqw').hidden=!r;$('operso').hidden=v!=='per';const q=Math.max(10,parseInt($('oq').value)||10);$('ot').textContent=(PR[p][v]+(r?(q-10)*6:0))+' €';};
+$('op').addEventListener('change',upd);$('ov2').addEventListener('change',upd);$('oq').addEventListener('input',upd);
+const setV=v=>{$('packs').classList.toggle('per',v==='per');document.querySelectorAll('.vsw button').forEach(b=>b.setAttribute('aria-checked',b.dataset.v===v));
+ document.querySelectorAll('#packg .amt').forEach(a=>a.textContent=a.dataset[v==='per'?'p':'s']+' €');
+ $('vnote').textContent=v==='per'?"Le nom et le logo de votre commerce sur chaque carte et chaque affiche. Maquette envoyée pour validation avant l'impression.":"Design Avisé sobre, sans le nom de votre commerce. Programmé pour votre fiche comme la version personnalisée.";
+ $('ov2').value=v;upd();};
+document.querySelectorAll('.vsw button').forEach(b=>b.addEventListener('click',()=>setV(b.dataset.v)));
 document.querySelectorAll('[data-pack]').forEach(a=>a.addEventListener('click',()=>{$('op').value=a.dataset.pack;upd();setTimeout(()=>$('on').focus({preventScroll:true}),600);}));
 upd();
 $('orderf').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,n=$('on').value.trim(),ok=$('ook'),btn=f.querySelector('button:not([type])');ok.style.display='block';
- const r=$('op').value.startsWith('Pack restaurant');
- const txt=`Commande Avisé\nPack : ${$('op').value}${r?' · '+$('oq').value+' tables':''}\nTotal : ${$('ot').textContent}\nÉtablissement : ${n}\nVille : ${$('ov').value}\nLivraison : ${$('oa').value}\nContact : ${$('oc').value}${$('om').value?'\nPrécision : '+$('om').value:''}`;
+ const r=$('op').value==='restaurant';
+ const txt=`Commande Avisé\nPack : ${PR[$('op').value].n} · ${$('ov2').value==='per'?'personnalisé':'standard'}${r?' · '+$('oq').value+' tables':''}\nTotal : ${$('ot').textContent}\nÉtablissement : ${n}\nVille : ${$('ov').value}\nLivraison : ${$('oa').value}\nContact : ${$('oc').value}${$('om').value?'\nPrécision : '+$('om').value:''}`;
  const fallback=msg=>{ok.textContent='';const p=document.createElement('p');p.textContent=msg;const w=document.createElement('a');w.className='btn';w.href=WA+'?text='+encodeURIComponent(txt);w.target='_blank';w.rel='noopener';w.textContent='Envoyer sur WhatsApp';
   const m=document.createElement('a');m.className='btn ghost';m.href=`mailto:${CONTACT.email}?subject=${encodeURIComponent('Commande : '+n)}&body=${encodeURIComponent(txt)}`;m.textContent='Envoyer par e-mail';
   const d=document.createElement('div');d.style.cssText='display:flex;gap:10px;flex-wrap:wrap;margin-top:10px';d.append(w,m);ok.append(p,d);};
@@ -601,7 +604,8 @@ const faqs=[["Comment marche la carte ?","Elle contient une puce NFC, la même t
  ["Quels délais de livraison ?","Votre pack est préparé et expédié sous 48 h après le paiement, puis livré par La Poste en 2 à 5 jours ouvrés, partout en France métropolitaine. La livraison est incluse dans le prix."],
  ["Comment se passe le paiement ?","Après votre commande, on vous envoie la facture sous 24 h. Vous payez par virement, en une fois, et votre pack part dès réception. Pas d'abonnement : la carte est à vous."],
  ["C'est autorisé par Google ?","Oui. Google autorise à demander un avis à ses clients. Ce qui est interdit, c'est d'acheter des avis, d'en écrire de faux, d'offrir une contrepartie ou de ne solliciter que les clients satisfaits. Nos cartes invitent tous vos clients, sans rien promettre."],
- ["Et si la carte ne marche pas ?","On la remplace gratuitement. Écrivez-nous avec une photo, on vous en renvoie une."],
+ ["Standard ou personnalisé, quelle différence ?","Les deux sont programmés pour votre fiche Google et fonctionnent pareil. Le standard porte un design Avisé sobre, « Votre avis compte ». Le personnalisé porte le nom et le logo de votre commerce : on vous envoie la maquette par e-mail, vous validez, puis on imprime."],
+ ["Et si la puce ne marche pas ?","On la remplace gratuitement. Écrivez-nous avec une photo, on vous en renvoie une."],
  ["Et la gestion des avis, c'est obligatoire ?","Non, c'est une option. Les cartes se commandent seules. Si vous voulez qu'on réponde à vos avis chaque mois, l'abonnement démarre à 29 € par mois, sans engagement de durée."],
  ["Dois-je vous donner mon mot de passe Google ?","Jamais. Pour les cartes, on a seulement besoin du nom et de la ville de votre établissement. Pour l'abonnement, vous nous ajoutez comme gestionnaire de votre fiche et vous restez propriétaire."]];
 $('faqs').innerHTML=faqs.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
